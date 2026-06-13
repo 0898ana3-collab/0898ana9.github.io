@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culturas Preincas | Aprendizaje Interactivo</title>
+    <style>
+        :root {
+            --primary-color: #8b4513; /* Tono tierra/andino */
+            --secondary-color: #d2b48c;
+            --text-color: #333;
+            --bg-color: #fdf5e6;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        nav a:hover {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+        }
+        /* Grid para Contenidos y Multimedia */
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            background-color: #fafafa;
+        }
+        .img-placeholder {
+            width: 100%;
+            height: 150px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        /* Chatbot UI */
+        #chatbot-container {
+            border: 2px solid var(--primary-color);
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 400px;
+        }
+        #chat-window {
+            flex: 1;
+            padding: 20px;
+            background: #fff;
+            overflow-y: auto;
+        }
+        #chat-input-area {
+            display: flex;
+            border-top: 1px solid #ddd;
+        }
+        #chat-input-area input {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            outline: none;
+        }
+        #chat-input-area button {
+            padding: 15px 25px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .message { margin-bottom: 15px; }
+        .bot-msg { color: var(--primary-color); font-weight: bold; }
+        .user-msg { text-align: right; color: #555; }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--primary-color);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Explorando las Culturas Preincas</h1>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#acerca">Acerca del Tema</a></li>
+                    <li><a href="#contenidos">Contenidos Educativos</a></li>
+                    <li><a href="#actividades">Actividades Interactivas</a></li>
+                    <li><a href="#recursos">Recursos Multimedia</a></li>
+                    <li><a href="#chatbot">Chatbot Educativo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="inicio">
+            <h2>Bienvenido a la Historia del Antiguo Perú</h2>
+            <p>Descubre el increíble legado de las sociedades que habitaron los Andes y la costa antes de la llegada del Imperio Inca. Esta plataforma está diseñada para que aprendas de manera interactiva y divertida.</p>
+        </section>
+
+        <section id="acerca">
+            <h2>Acerca de las Culturas Preincas</h2>
+            <p>Las culturas preincas fueron civilizaciones complejas que desarrollaron avanzados conocimientos en agricultura, ingeniería, arte, textilería y astronomía. A través de este sitio, exploraremos cómo vivían, qué creían y qué nos dejaron como herencia cultural.</p>
+        </section>
+
+        <section id="contenidos">
+            <h2>Contenidos Educativos</h2>
+            <div class="grid-4">
+                <div class="card">
+                    <div class="img-placeholder">[Imagen Chavín]</div>
+                    <h3>1. Cultura Chavín</h3>
+                    <p>Conocidos por su centro ceremonial Chavín de Huántar y sus impresionantes cabezas clavas.</p>
+                </div>
+                <div class="card">
+                    <div class="img-placeholder">[Imagen Paracas]</div>
+                    <h3>2. Cultura Paracas</h3>
+                    <p>Famosos por sus trepanaciones craneanas y sus hermosos y coloridos fardos funerarios (textiles).</p>
+                </div>
+                <div class="card">
+                    <div class="img-placeholder">[Imagen Nazca]</div>
+                    <h3>3. Cultura Nazca</h3>
+                    <p>Mundialmente reconocidos por las misteriosas Líneas de Nazca y su cerámica policromada.</p>
+                </div>
+                <div class="card">
+                    <div class="img-placeholder">[Imagen Mochica]</div>
+                    <h3>4. Cultura Mochica</h3>
+                    <p>Grandes ceramistas (huacos retratos) y constructores de huacas (Huaca del Sol y de la Luna).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="actividades">
+            <h2>Actividades Interactivas</h2>
+            <div class="grid-4">
+                <div class="card">
+                    <h3>Actividad 1: Quiz Preinca</h3>
+                    <p>Pon a prueba tus conocimientos sobre los dioses y descubrimientos.</p>
+                    <button>Jugar ahora</button>
+                </div>
+                <div class="card">
+                    <h3>Actividad 2: Mapa Interactivo</h3>
+                    <p>Ubica geográficamente dónde se desarrolló cada cultura.</p>
+                    <button>Explorar Mapa</button>
+                </div>
+                <div class="card">
+                    <h3>Actividad 3: Memorama Cerámico</h3>
+                    <p>Encuentra los pares de los diferentes tipos de huacos.</p>
+                    <button>Jugar Memorama</button>
+                </div>
+                <div class="card">
+                    <h3>Actividad 4: Línea de Tiempo</h3>
+                    <p>Arrastra los eventos a su época correspondiente.</p>
+                    <button>Armar Línea</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="recursos">
+            <h2>Recursos Multimedia</h2>
+            <h3>Galería de Imágenes (Mínimo 10)</h3>
+            <div class="grid-4">
+                <div class="img-placeholder">[Img 1: Lanzón Monolítico]</div>
+                <div class="img-placeholder">[Img 2: Cabeza Clava]</div>
+                <div class="img-placeholder">[Img 3: Manto Paracas]</div>
+                <div class="img-placeholder">[Img 4: Cráneo Trepanado]</div>
+                <div class="img-placeholder">[Img 5: Líneas de Nazca - Colibrí]</div>
+                <div class="img-placeholder">[Img 6: Líneas de Nazca - Mono]</div>
+                <div class="img-placeholder">[Img 7: Huaco Retrato Moche]</div>
+                <div class="img-placeholder">[Img 8: Señor de Sipán]</div>
+                <div class="img-placeholder">[Img 9: Huaca de la Luna]</div>
+                <div class="img-placeholder">[Img 10: Tumi de Oro]</div>
+            </div>
+
+            <h3 style="margin-top: 30px;">Videos Educativos (Mínimo 2)</h3>
+            <div class="grid-4">
+                <div class="img-placeholder" style="height: 200px;">[Insertar Iframe Video 1]</div>
+                <div class="img-placeholder" style="height: 200px;">[Insertar Iframe Video 2]</div>
+            </div>
+
+            <h3 style="margin-top: 30px;">Recursos Externos de Apoyo (Mínimo 2)</h3>
+            <ul>
+                <li><a href="#" target="_blank">Enlace 1: Museo Larco - Colección Virtual</a></li>
+                <li><a href="#" target="_blank">Enlace 2: Ministerio de Cultura - Visitas Virtuales a Museos</a></li>
+            </ul>
+        </section>
+
+        <section id="chatbot">
+            <h2>Chatbot Educativo "AmautaBot"</h2>
+            <p>¿Tienes dudas sobre los fardos funerarios o los huacos retratos? ¡Pregúntale a nuestro asistente virtual inteligente!</p>
+            <div id="chatbot-container">
+                <div id="chat-window">
+                    <div class="message bot-msg">AmautaBot: ¡Hola! Soy AmautaBot, tu guía en la historia Preinca. ¿En qué cultura te gustaría profundizar hoy?</div>
+                </div>
+                <div id="chat-input-area">
+                    <input type="text" id="user-input" placeholder="Escribe tu pregunta aquí...">
+                    <button onclick="enviarMensaje()">Enviar</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Proyecto Final de Software Educativo | Desarrollado por Profesor de Ciencias Sociales</p>
+    </footer>
+
+    <script>
+        // Lógica básica para simular el Chatbot Educativo
+        function enviarMensaje() {
+            var input = document.getElementById("user-input");
+            var chatWindow = document.getElementById("chat-window");
+            var mensaje = input.value;
+
+            if(mensaje.trim() !== "") {
+                // Mensaje del usuario
+                chatWindow.innerHTML += '<div class="message user-msg">Tú: ' + mensaje + '</div>';
+                input.value = "";
+                chatWindow.scrollTop = chatWindow.scrollHeight;
+
+                // Respuesta simulada del bot (Aquí deberías conectar la API de tu IA real)
+                setTimeout(function() {
+                    chatWindow.innerHTML += '<div class="message bot-msg">AmautaBot: Esa es una excelente pregunta. Las culturas preincas guardan muchos misterios. (Aquí se conectará la respuesta de la IA).</div>';
+                    chatWindow.scrollTop = chatWindow.scrollHeight;
+                }, 1000);
+            }
+        }
+
+        // Permitir usar la tecla Enter para enviar
+        document.getElementById("user-input").addEventListener("keypress", function(event) {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                enviarMensaje();
+            }
+        });
+    </script>
+</body>
+</html>
